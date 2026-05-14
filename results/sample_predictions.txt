@@ -1,0 +1,9 @@
+TEXT: The refund process was excellent
+PREDICTION: positive
+--------------------------------------------------
+TEXT: My issue has not been resolved
+PREDICTION: negative
+--------------------------------------------------
+TEXT: Please provide account details
+PREDICTION: neutral
+--------------------------------------------------
